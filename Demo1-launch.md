@@ -1,0 +1,1 @@
+You can use, as example, the bash script launch_demo1.sh
