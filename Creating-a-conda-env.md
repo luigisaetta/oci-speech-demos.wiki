@@ -8,6 +8,7 @@ conda create -n oci_speech python=3.9
 conda activate oci_speech
 pip install oci -U
 pip install ocifs -U
+pip install soundfile
 pip install streamlit -U
 pip install tqdm
 ```
