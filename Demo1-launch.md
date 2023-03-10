@@ -1,1 +1,1 @@
-You can use, as example, the bash script launch_demo1.sh
+You can use, as example, the bash script [launch_demo1.sh](https://github.com/luigisaetta/oci-speech-demos/blob/main/launch_demo1.sh)
