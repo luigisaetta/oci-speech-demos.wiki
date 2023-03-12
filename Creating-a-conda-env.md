@@ -13,4 +13,4 @@ pip install streamlit -U
 pip install tqdm
 ```
 
-At this point you need only to config oci, creating the key-pair.
+At this point you need only to config oci library, creating the key-pair.
