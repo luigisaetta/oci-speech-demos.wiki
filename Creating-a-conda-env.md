@@ -17,6 +17,8 @@ At this point you need only to config oci library, creating the key-pair.
 
 Additional libraries:
 
-If you want to use demo3, to compute WER, you need to run tese additional commands
+If you want to use demo3, to compute WER, you need to run tese additional commands:
+```
 pip install evaluate
 pip install jiwer
+```
